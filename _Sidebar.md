@@ -22,4 +22,4 @@
 - 6 [功能说明](https://github.com/alwaysmavs/PLCameraStreamingKit/wiki/6-%E7%9F%A5%E8%AF%86%E7%9A%84%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE)
 	 - 6.1 [丢帧策略](https://github.com/alwaysmavs/PLCameraStreamingKit/wiki/6-%E7%9F%A5%E8%AF%86%E7%9A%84%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.1)
 - 7 [API查询](https://github.com/alwaysmavs/PLCameraStreamingKit/wiki/7-API%E5%8F%82%E8%80%83)
-- 8 [历史记录](#8)
+- 8 [历史记录](https://github.com/alwaysmavs/PLCameraStreamingKit/wiki/8-%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95)
