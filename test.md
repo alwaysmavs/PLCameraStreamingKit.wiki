@@ -4,4 +4,4 @@ PLStreamingKit 是一个适用于 iOS 的 RTMP 直播推流 SDK，可高度定�
 
 PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，只包括音视频数据的编码处理和发送。
 
-##详细开发文档请参见本项目的 [wiki]()
+###详细开发文档请参见 [wiki]()
